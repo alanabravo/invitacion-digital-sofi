@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎉 Invitación Digital XV años - Sofia
 
-## Getting Started
+Invitación web elegante y moderna para celebración de XV años, desarrollada con Next.js y Tailwind CSS.
 
-First, run the development server:
+## 🌟 Características
+
+- Diseño elegante con animaciones fluidas
+- Reproductor de música integrado
+- Contador regresivo hasta el evento
+- Modal con datos bancarios para regalos
+- Completamente responsive
+- Fuente personalizada Rouge Script
+
+## 🚀 Tecnologías
+
+- **Next.js 14+** - Framework React
+- **TypeScript** - Tipado estático
+- **Tailwind CSS** - Estilos
+- **Google Fonts** - Tipografía
+
+## 📦 Instalación
 
 ```bash
+# Clonar el repositorio
+git clone [tu-repositorio]
+
+# Instalar dependencias
+npm install
+# o
+yarn install
+# o
+pnpm install
+
+# Ejecutar en desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+La aplicación estará disponible en `http://localhost:3000`
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Configuración
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Crear un archivo `.env.local` en la raíz del proyecto con las siguientes variables:
 
-## Learn More
+```env
+# Datos de contacto
+NEXT_PUBLIC_PHONE=https://wa.me/5491234567890
 
-To learn more about Next.js, take a look at the following resources:
+# Ubicación del evento
+NEXT_PUBLIC_ADDRESS=https://maps.google.com/?q=direccion-del-salon
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Cuenta bancaria 1
+NEXT_PUBLIC_ALIAS1=tu.alias.mp
+NEXT_PUBLIC_CVU1=0000000000000000000000
+NEXT_PUBLIC_TITULAR1=Nombre Completo
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Cuenta bancaria 2
+NEXT_PUBLIC_ALIAS2=otro.alias.mp
+NEXT_PUBLIC_CVU2=0000000000000000000000
+NEXT_PUBLIC_TITULAR2=Otro Nombre
+```
 
-## Deploy on Vercel
+## 📁 Estructura del Proyecto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+├── app/
+│   ├── components/
+│   │   ├── countdown.tsx      # Contador regresivo
+│   │   ├── datos-mp.tsx       # Modal con datos bancarios
+│   │   ├── music-player.tsx   # Reproductor de música
+│   │   └── section.tsx        # Componente de sección reutilizable
+│   ├── page.tsx               # Página principal
+│   └── layout.tsx             # Layout base
+├── public/
+│   ├── fondo.png              # Imagen de fondo
+│   ├── image1.jpeg            # Imagen decorativa 1
+│   └── image2.jpeg            # Imagen decorativa 2
+└── README.md
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Personalización
+
+### Cambiar colores
+Editar las clases de Tailwind en los componentes o agregar colores personalizados en `tailwind.config.ts`
+
+### Cambiar fuentes
+Modificar la importación en `page.tsx`:
+```typescript
+import { Rouge_Script } from "next/font/google";
+```
+
+## Scripts Disponibles
+
+```bash
+npm run dev      # Desarrollo
+```
+
+## Licencia
+
+Este proyecto fue creado para uso personal.
+
+---
+
+Hecho con amor para Sofia
