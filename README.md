@@ -18,23 +18,6 @@ Invitación web elegante y moderna para celebración de XV años, desarrollada c
 - **Tailwind CSS** - Estilos
 - **Google Fonts** - Tipografía
 
-## 📦 Instalación
-
-```bash
-# Clonar el repositorio
-git clone [tu-repositorio]
-
-# Instalar dependencias
-npm install
-# o
-yarn install
-# o
-pnpm install
-
-# Ejecutar en desarrollo
-npm run dev
-```
-
 La aplicación estará disponible en `http://localhost:3000`
 
 ## Configuración

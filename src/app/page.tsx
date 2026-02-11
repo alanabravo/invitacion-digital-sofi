@@ -71,6 +71,29 @@ export default function Home() {
         </div>
       </Section>
 
+      {/* Carpeta compartida */}
+      <Section image="/fondo-silver.png">
+        <div
+          className="space-y-4 max-w-[320px] mx-auto
+                  bg-black/55 backdrop-blur-md
+                  px-6 py-6 rounded-2xl text-white"
+        >
+          <p className="opacity-90 leading-relaxed">
+            Creamos una carpeta para que puedas subir fotos y videos de la
+            fiesta
+          </p>
+
+          <a
+            href={process.env.NEXT_PUBLIC_DRIVE}
+            className="inline-block bg-white/15 hover:bg-white/25
+                 transition px-6 py-3 rounded-full font-medium"
+            target="_blank"
+          >
+            Compartinos tus fotos aquí
+          </a>
+        </div>
+      </Section>
+
       {/* Regalo */}
       <Section image="/fondo.png">
         <div className="space-y-4 max-w-[270px]">
@@ -92,7 +115,7 @@ export default function Home() {
       <Section title="Confirmar asistencia" image="/fondo.png">
         <div className="space-y-4 max-w-[270px]">
           <p className="opacity-70">
-            Por favor confirmá tu asistencia. Tenés tiempo hasta el 18/03/2026
+            Por favor confirmá tu asistencia. Tenés tiempo hasta el 25/03/2026
           </p>
 
           <a
